@@ -1,1 +1,1 @@
-# SammuSeek
+# Sammuseek
